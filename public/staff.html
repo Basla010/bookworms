@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff - Bookworms</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="/">Bookworms</a></h1>
+    <nav id="nav"></nav>
+  </header>
+
+  <main>
+    <p id="status"></p>
+
+    <div id="staff-panel" hidden>
+      <div class="staff-top">
+        <h2 class="page-title">Orders</h2>
+        <button id="notify-btn" class="btn btn-secondary" type="button">Turn on sound and desktop alerts</button>
+      </div>
+
+      <p id="notice" class="notice" hidden></p>
+
+      <div class="tabs" id="tabs">
+        <button class="tab active" data-status="pending">Waiting <span id="count-pending" class="badge" hidden></span></button>
+        <button class="tab" data-status="in_progress">In progress <span id="count-in_progress" class="badge badge-grey" hidden></span></button>
+        <button class="tab" data-status="shipped">On the way</button>
+        <button class="tab" data-status="delivered">Delivered</button>
+        <button class="tab" data-status="cancelled">Cancelled</button>
+      </div>
+
+      <div id="orders"></div>
+    </div>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/staff.js"></script>
+</body>
+</html>

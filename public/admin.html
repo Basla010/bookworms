@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Bookworms</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="/">Bookworms</a></h1>
+    <nav id="nav"></nav>
+  </header>
+
+  <main>
+    <p id="status"></p>
+
+    <div id="admin-panel" hidden>
+      <h2 class="page-title">Admin panel</h2>
+
+      <section class="panel">
+        <h3 id="form-title">Add a book</h3>
+        <p id="message" class="message"></p>
+
+        <form id="book-form" class="admin-form">
+          <input type="hidden" id="book-id">
+
+          <label>Title <input type="text" id="title" required maxlength="200" dir="auto"></label>
+          <label>Author <input type="text" id="author" required maxlength="200" dir="auto"></label>
+          <label>Category <input type="text" id="category" required maxlength="60" dir="auto"></label>
+          <label class="wide">Genres (separate with commas, or leave empty to add them automatically)
+            <input type="text" id="genres" maxlength="200" dir="auto" placeholder="Fantasy, Magic, Adventure, Coming-of-Age">
+          </label>
+          <label>Price ($) <input type="number" id="price" required min="0" step="0.01"></label>
+          <label>Stock <input type="number" id="stock" required min="0" step="1"></label>
+          <label>Cover color <input type="color" id="cover_color" value="#4f46e5"></label>
+
+          <label class="wide">Cover image (JPG, PNG or WebP, max 3 MB)
+            <input type="file" id="cover_file" accept="image/jpeg,image/png,image/webp">
+          </label>
+          <input type="hidden" id="cover_image">
+          <div class="wide cover-preview" id="cover-preview" hidden>
+            <img id="cover-img" alt="Cover preview">
+            <span id="cover-status"></span>
+          </div>
+
+          <label class="wide">Description
+            <textarea id="description" rows="3" maxlength="2000" dir="auto"></textarea>
+          </label>
+
+          <div class="form-actions wide">
+            <button type="submit" class="btn" id="save-btn">Add book</button>
+            <button type="button" class="btn btn-secondary" id="cancel-btn" hidden>Cancel edit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h3>Books</h3>
+        <div class="table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Title</th><th>Category</th><th>Price</th><th>Stock</th><th></th></tr>
+            </thead>
+            <tbody id="books-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Orders</h3>
+        <p>Confirming, shipping and cancelling orders is done on the <a href="/staff.html">Staff page</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

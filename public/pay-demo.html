@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - Bookworms</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="/">Bookworms</a></h1>
+    <nav id="nav"></nav>
+  </header>
+
+  <main>
+    <form id="pay-form" class="panel demo-pay" novalidate>
+      <p class="demo-tag"><strong>Demo payment.</strong> This is a practice page. No real money is taken and nothing you type here is saved.</p>
+      <h3 id="pay-title">Pay by card</h3>
+      <p id="pay-status">Loading...</p>
+
+      <label>Card number
+        <input id="card" inputmode="numeric" autocomplete="off" maxlength="23" value="4242 4242 4242 4242">
+      </label>
+      <label>Name on card
+        <input id="holder" autocomplete="off" maxlength="60" value="TEST CUSTOMER">
+      </label>
+      <div class="row">
+        <label>Expiry (MM/YY)
+          <input id="expiry" autocomplete="off" maxlength="5" value="12/30">
+        </label>
+        <label>CVC
+          <input id="cvc" inputmode="numeric" autocomplete="off" maxlength="4" value="123">
+        </label>
+      </div>
+
+      <p id="pay-msg" class="message"></p>
+      <div class="form-actions">
+        <button type="submit" class="btn" id="pay-btn" disabled>Pay</button>
+        <a class="btn btn-secondary btn-link" href="/orders.html">Cancel</a>
+      </div>
+    </form>
+  </main>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/pay-demo.js"></script>
+</body>
+</html>

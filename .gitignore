@@ -1,0 +1,4 @@
+node_modules/
+db/bookstore.db*
+public/uploads/
+.env

@@ -1,0 +1,56 @@
+
+/* Cover images */
+.cover-img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.book-cover {
+  height: auto;
+  aspect-ratio: 2 / 3;
+}
+
+img.detail-cover {
+  min-height: 0;
+  height: auto;
+  aspect-ratio: 2 / 3;
+}
+
+img.cart-cover {
+  width: 50px;
+  height: 70px;
+}
+
+.cart-cover span {
+  display: none;
+}
+
+/* Pages */
+.pager {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  color: var(--muted);
+}
+
+.pager-btn {
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius);
+  background: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.pager-btn:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.pager-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
